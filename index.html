@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Just Move — Sports & Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Notice -->
+  <div class="topbar">Free Shipping over $100 • 30-Day Returns</div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <button class="hamburger" aria-label="Open menu" id="openNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="logo" href="#">Just<span>Move</span></a>
+
+      <nav class="nav" id="nav">
+        <button class="nav__close" id="closeNav" aria-label="Close menu">✕</button>
+        <ul class="nav__links">
+          <li><a href="#men">Men</a></li>
+          <li><a href="#women">Women</a></li>
+          <li><a href="#kids">Kids</a></li>
+          <li class="nav__pill"><a href="#new">New & Featured</a></li>
+          <li><a href="#sale">Sale</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">🔎</button>
+        <button class="icon-btn" id="cartBtn" aria-label="Cart">🛒<span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search drawer -->
+  <div class="search" id="searchDrawer" aria-hidden="true">
+    <div class="search__content">
+      <input type="text" placeholder="Search shoes, clothing, accessories…" id="searchInput" />
+      <button class="btn" id="searchClose">Close</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="new" aria-label="Hero Promotion">
+    <div class="hero__media">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop" alt="Athlete running in city at sunrise">
+    </div>
+    <div class="hero__content container">
+      <p class="eyebrow">New Drop</p>
+      <h1>Run The City</h1>
+      <p class="lead">Lightweight. Responsive. Built to move fast. Meet the Velocity Pro.</p>
+      <div class="cta-row">
+        <a href="#products" class="btn btn--primary">Shop Now</a>
+        <a href="#categories" class="btn btn--ghost">Explore Collections</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category tiles -->
+  <section class="categories container" id="categories" aria-label="Shop by Category">
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1200&auto=format&fit=crop" alt="Men running shoes">
+      <div class="tile__body">
+        <h3>Men</h3>
+        <a href="#men" class="link">Shop Men →</a>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" alt="Women lifestyle sneakers">
+      <div class="tile__body">
+        <h3>Women</h3>
+        <a href="#women" class="link">Shop Women →</a>
+      </div>
+    </article>
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1608231351499-0c57b16d84f6?q=80&w=1200&auto=format&fit=crop" alt="Kids sneakers colorful">
+      <div class="tile__body">
+        <h3>Kids</h3>
+        <a href="#kids" class="link">Shop Kids →</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- Products -->
+  <section class="products container" id="products" aria-label="Featured Products">
+    <div class="section-head">
+      <h2>Featured</h2>
+      <a class="link" href="#sale">View all →</a>
+    </div>
+
+    <div class="grid">
+      <!-- Card 1 -->
+      <article class="card">
+        <div class="card__media">
+          <span class="badge badge--sale">New</span>
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop" alt="Velocity Pro in white/black">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Velocity Pro</h3>
+          <p class="card__subtitle">Men's Road Running Shoes</p>
+          <div class="card__price">$169</div>
+          <button class="btn btn--block addToCart" data-name="Velocity Pro">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card">
+        <div class="card__media">
+          <span class="badge">Best Seller</span>
+          <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400&auto=format&fit=crop" alt="Air Zoom Sprint">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Air Zoom Sprint</h3>
+          <p class="card__subtitle">Women's Training Shoes</p>
+          <div class="card__price">$139</div>
+          <button class="btn btn--block addToCart" data-name="Air Zoom Sprint">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="card">
+        <div class="card__media">
+          <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=1400&auto=format&fit=crop" alt="Flex Runner Kids">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Flex Runner</h3>
+          <p class="card__subtitle">Kids' Easy-On Shoes</p>
+          <div class="card__price">$69</div>
+          <button class="btn btn--block addToCart" data-name="Flex Runner">Add to Cart</button>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="card">
+        <div class="card__media">
+          <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?q=80&w=1400&auto=format&fit=crop" alt="Everyday Essentials Tee">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Essentials Tee</h3>
+          <p class="card__subtitle">Soft Cotton, Classic Fit</p>
+          <div class="card__price">$29</div>
+          <button class="btn btn--block addToCart" data-name="Essentials Tee">Add to Cart</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Strip / Story -->
+  <section class="strip" aria-label="Brand Story">
+    <div class="container strip__inner">
+      <h3>Designed for movement. Built for life.</h3>
+      <a href="#story" class="btn btn--ghost">Read the Story</a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter container" aria-label="Newsletter">
+    <div class="newsletter__box">
+      <h3>Join the Club</h3>
+      <p>Get updates on drops, early access and exclusive offers.</p>
+      <form class="newsletter__form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn btn--primary">Subscribe</button>
+      </form>
+      <p class="tiny">By subscribing you agree to our Terms & Privacy.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--footer" href="#">Just<span>Move</span></a>
+        <p class="muted">Sport & lifestyle gear engineered for everyday athletes.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#men">Men</a></li>
+          <li><a href="#women">Women</a></li>
+          <li><a href="#kids">Kids</a></li>
+          <li><a href="#sale">Sale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Order Status</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul class="socials">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footnote">
+      <small>© 2025 JustMove. For demo/educational use.</small>
+    </div>
+  </footer>
+
+  <!-- Cart Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
